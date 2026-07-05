@@ -1,0 +1,37 @@
+.container{
+    margin-top:40px;
+    margin-bottom:40px;
+}
+
+.employee-form{
+    padding:35px;
+}
+
+.employee-table{
+    padding:30px;
+}
+
+.table{
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.table thead{
+    background:#2563eb;
+    color:white;
+}
+
+.table th,
+.table td{
+    vertical-align:middle;
+    text-align:center;
+}
+
+.search-box{
+    width:350px;
+}
+
+.icon{
+    margin-right:8px;
+    color:#2563eb;
+}
